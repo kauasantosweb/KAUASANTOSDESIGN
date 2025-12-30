@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Kauã Santos Design</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="img/logo.png" type="image/png">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    body {
+      background: #0d0d0d;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* EFEITO CORTINA */
+    .curtain {
+      position: fixed;
+      width: 100%;
+      height: 100vh;
+      background: #000;
+      z-index: 9999;
+      animation: openCurtain 1.6s ease forwards;
+    }
+
+    @keyframes openCurtain {
+      from { transform: translateY(0); }
+      to { transform: translateY(-100%); }
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px 60px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      max-width: 750px;
+      margin: auto;
+      color: #bdbdbd;
+      line-height: 1.7;
+      font-size: 1.1rem;
+    }
+
+    section {
+      padding: 60px 8%;
+    }
+
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border-radius: 18px;
+      padding: 35px 25px;
+      text-align: center;
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px rgba(255,255,255,0.08);
+    }
+
+    .card h2 {
+      font-size: 1.7rem;
+      margin-bottom: 20px;
+    }
+
+    .card ul {
+      list-style: none;
+      line-height: 2;
+      color: #cfcfcf;
+    }
+
+    .price {
+      margin: 25px 0;
+      font-size: 1.9rem;
+      font-weight: bold;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: 30px;
+      background: #25D366;
+      color: #000;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #1ebe5d;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: #777;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="curtain"></div>
+
+  <header>
+    <h1>Kauã Santos Design</h1>
+    <p>
+      Especialista em design e social media, criando conteúdos modernos, estratégicos
+      e profissionais para marcas que desejam crescer no digital com presença forte,
+      identidade visual consistente e maior engajamento nas redes sociais.
+    </p>
+  </header>
+
+  <section>
+    <div class="packages">
+
+      <!-- PACOTE START -->
+      <div class="card">
+        <h2>Pacote Start</h2>
+        <ul>
+          <li>✔ 3 postagens semanais</li>
+          <li>✔ 2 stories criativos</li>
+          <li>✔ Identidade visual profissional</li>
+        </ul>
+        <div class="price">R$ 200</div>
+        <a class="btn" href="https://wa.me/5521993429576?text=Olá,%20esse%20é%20o%20pacote%20que%20quero:%20Pacote%20Start%20-%20Kauã%20Santos%20Design" target="_blank">
+          Escolher pacote
+        </a>
+      </div>
+
+      <!-- PACOTE PRO -->
+      <div class="card">
+        <h2>Pacote Pro</h2>
+        <ul>
+          <li>✔ 3 postagens semanais</li>
+          <li>✔ 2 stories estratégicos</li>
+          <li>✔ 1 reels dinâmico</li>
+        </ul>
+        <div class="price">R$ 250</div>
+        <a class="btn" href="https://wa.me/5521993429576?text=Olá,%20esse%20é%20o%20pacote%20que%20quero:%20Pacote%20Pro%20-%20Kauã%20Santos%20Design" target="_blank">
+          Escolher pacote
+        </a>
+      </div>
+
+      <!-- PACOTE PREMIUM -->
+      <div class="card">
+        <h2>Pacote Premium</h2>
+        <ul>
+          <li>✔ 4 postagens semanais</li>
+          <li>✔ 3 stories profissionais</li>
+          <li>✔ 3 reels de alto engajamento</li>
+        </ul>
+        <div class="price">Sob consulta</div>
+        <a class="btn" href="https://wa.me/5521993429576?text=Olá,%20esse%20é%20o%20pacote%20que%20quero:%20Pacote%20Premium%20-%20Kauã%20Santos%20Design" target="_blank">
+          Escolher pacote
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2025 · Kauã Santos Design — Criatividade, estratégia e resultados reais.
+  </footer>
+
+</body>
+</html>
